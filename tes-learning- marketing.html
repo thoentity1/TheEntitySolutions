@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover TES Learning Hub, a learning management platform for corporate organisations and independent training providers. Explore the platform before signing in.">
+<title>TES Learning Hub | Learn. Grow. Achieve. | The Entity Solutions</title>
+<style>
+:root{--navy:#071827;--navy2:#0c2638;--panel:#103247;--teal:#22d3c5;--teal2:#8af2e8;--white:#f5fbff;--muted:#b5c8d3;--line:rgba(157,205,218,.18)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--white);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,24,39,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:21px;font-weight:800;letter-spacing:.04em}.brand span{color:var(--teal)}.brand small{display:block;font-size:9px;letter-spacing:.16em;color:var(--muted);font-weight:600;margin-top:-5px}
+.links{display:flex;align-items:center;gap:15px;font-size:13px;color:var(--muted)}.links a:hover{color:var(--teal)}.button{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:8px;background:var(--teal);color:#05202a;font-weight:800;font-size:13px;border:1px solid var(--teal);transition:.2s}.button:hover{transform:translateY(-2px);background:var(--teal2)}.button.ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.25)}
+.hero{padding:94px 0 82px;background:radial-gradient(ellipse at 78% 25%,rgba(34,211,197,.14),transparent 38%),linear-gradient(120deg,#071827,#0a2335 70%,#0b2b3d)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--teal);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--teal)}
+h1{font-size:clamp(42px,5.4vw,66px);line-height:1.06;letter-spacing:-.045em;margin:20px 0}.hero h1 em{font-style:normal;color:var(--teal)}.lead{font-size:17px;color:var(--muted);max-width:610px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.micro{font-size:11px;color:#91aab8;margin-top:18px}
+.mockup{background:linear-gradient(145deg,#123b50,#0a2234);border:1px solid rgba(112,220,215,.28);border-radius:18px;padding:18px;box-shadow:0 30px 80px #0006;transform:perspective(1000px) rotateY(-5deg)}.mock-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:3px 3px 14px;font-size:11px;color:var(--muted)}.mock-brand{font-weight:800;color:white}.mock-brand b{color:var(--teal)}.mock-body{display:grid;grid-template-columns:100px 1fr;gap:14px;padding-top:16px}.mock-side{display:grid;align-content:start;gap:9px}.mock-side i{height:8px;border-radius:5px;background:#285064}.mock-side i:first-child{background:var(--teal);width:78%}.mock-content h3{font-size:15px;margin:0 0 12px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.metric{background:#174258;border:1px solid var(--line);padding:12px;border-radius:9px}.metric b{display:block;font-size:19px;color:var(--teal)}.metric span{font-size:9px;color:var(--muted)}.mock-row{margin-top:10px;background:#12384d;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:10px;color:var(--muted)}.bar{height:6px;border-radius:9px;background:#24495b;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;width:72%;background:var(--teal);border-radius:9px}
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}.trust-inner{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;color:#a9c0cb;font-size:12px}.trust strong{color:var(--teal);margin-right:6px}
+section{padding:84px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}.section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.15;margin:13px 0}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,rgba(17,53,72,.9),rgba(10,35,52,.95));border:1px solid var(--line);border-radius:14px;padding:25px}.icon{width:42px;height:42px;border-radius:11px;background:rgba(34,211,197,.12);color:var(--teal);display:grid;place-items:center;font-size:20px;margin-bottom:17px}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:13px}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.split h2{font-size:clamp(30px,4vw,42px);line-height:1.15;margin:12px 0}.split p{color:var(--muted)}.checklist{display:grid;gap:13px;margin-top:23px}.check{display:flex;gap:12px;font-size:14px;color:#d8e7ed}.check b{color:var(--teal)}
+.audience{background:#0a2030}.audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.audience-card{padding:30px;border-radius:15px;border:1px solid var(--line);background:#102f43}.audience-card h3{font-size:22px;margin:0 0 8px}.audience-card p{color:var(--muted);font-size:14px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tags span{font-size:10px;border:1px solid rgba(34,211,197,.3);color:var(--teal2);border-radius:20px;padding:5px 9px}
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.feature{padding:17px;border:1px solid var(--line);border-radius:11px;background:rgba(16,49,68,.55)}.feature b{display:block;font-size:14px}.feature span{font-size:12px;color:var(--muted)}
+.cta{padding:66px 0;background:linear-gradient(110deg,#0d3b4c,#0b2639);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{font-size:clamp(28px,4vw,40px);margin:0 0 8px}.cta p{color:var(--muted);margin:0}
+.form-wrap{max-width:720px;margin:auto;background:#102f43;border:1px solid var(--line);border-radius:16px;padding:30px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#c6d9e1}.field input,.field select,.field textarea{width:100%;padding:12px;border-radius:7px;border:1px solid #315467;background:#092235;color:white;font:inherit;font-size:13px}.field textarea{min-height:95px;resize:vertical}.form-note{font-size:11px;color:#91aab8;margin-top:12px}
+footer{padding:32px 0;color:#91aab8;font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:23px}
+@media(max-width:850px){.hero-grid,.split{grid-template-columns:1fr}.mockup{max-width:600px;transform:none}.cards{grid-template-columns:repeat(2,1fr)}.links{gap:13px}.links a:not(.button){display:none}.cta-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:600px){.nav{height:66px}.links{gap:0}.links .button{padding:10px 12px;font-size:11px}.hero{padding:66px 0}.cards,.audience-grid,.feature-list{grid-template-columns:1fr}.mock-body{grid-template-columns:65px 1fr}.metrics{gap:5px}.metric{padding:8px}.metric b{font-size:16px}section{padding:62px 0}.form-wrap{padding:20px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.trust-inner{gap:13px 25px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#">TES <span>LEARNING</span><small>THE ENTITY SOLUTIONS</small></a>
+<nav class="links"><a href="#solutions">Solutions</a><a href="#features">Features</a><a href="#about">About</a><a class="button ghost" href="login.html">Sign in</a><a class="button" href="#demo">Request a demo</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="container hero-grid">
+<div><div class="eyebrow">Welcome to TES Learning Hub</div>
+<h1>Build skills.<br><em>Grow people.</em><br>Move forward.</h1>
+<p class="lead">One connected learning space for organisations and training providers. Discover courses, support skills development, manage learning activity and keep progress in view.</p>
+<div class="hero-actions"><a class="button" href="#demo">Request a product demo&nbsp; →</a><a class="button ghost" href="login.html">Already a member? Sign in</a></div>
+<div class="micro">Explore the platform. Discover what your learning journey could look like.<br>A product of The Entity Solutions (Pty) Ltd</div></div>
+<div class="mockup" aria-label="Illustrative TES Learning dashboard preview">
+<div class="mock-top"><span class="mock-brand">TES <b>LEARNING</b></span><span>TES Learning Hub&nbsp; • &nbsp;Platform preview</span></div>
+<div class="mock-body"><div class="mock-side"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mock-content"><h3>Learning overview</h3><div class="metrics"><div class="metric"><b>Learn</b><span>Course catalogue</span></div><div class="metric"><b>Track</b><span>Learning progress</span></div><div class="metric"><b>Grow</b><span>Skills development</span></div></div><div class="mock-row">Course progress <b style="float:right;color:#fff">In progress</b><div class="bar"><i></i></div></div><div class="mock-row">Assessment &amp; learning records <b style="float:right;color:#fff">Workspace</b></div><div class="mock-row">Certificates and reporting <b style="float:right;color:#fff">管理</b></div></div></div>
+</div>
+</div></section>
+<div class="trust"><div class="container trust-inner"><span><strong>01</strong> Organise learning</span><span><strong>02</strong> Support development</span><span><strong>03</strong> Monitor progress</span><span><strong>04</strong> Understand outcomes</span></div></div>
+<section id="solutions"><div class="container"><div class="section-head"><div class="eyebrow">One platform, two audiences</div><h2>Learning solutions that work for your organisation</h2><p>Whether you develop your own people or deliver training to learners and clients, TES Learning is designed to support the learning journey.</p></div>
+<div class="audience-grid">
+<div class="audience-card"><div class="icon">▦</div><h3>For corporate organisations</h3><p>Bring employee learning and development activities into a more organised environment. Support onboarding, assigned learning, mandatory programmes and management visibility.</p><div class="tags"><span>Employee onboarding</span><span>Mandatory training</span><span>Team development</span><span>Training records</span></div></div>
+<div class="audience-card"><div class="icon">◇</div><h3>For training providers</h3><p>Support course delivery and learner administration with tools for course catalogues, learning activities, assessments, progress monitoring and certificates.</p><div class="tags"><span>Course catalogue</span><span>Learner management</span><span>Assessments</span><span>Certificates</span></div></div>
+</div></div></section>
+<section id="features"><div class="container"><div class="section-head"><div class="eyebrow">A connected learning experience</div><h2>Everything organised around learning</h2><p>TES Learning brings together learner-facing experiences and administration tools in one platform concept.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">▤</div><h3>Course management</h3><p>Organise course information, learning content and course catalogues.</p></div>
+<div class="card"><div class="icon">◎</div><h3>Learner management</h3><p>Maintain learner profiles, roles and learning administration workflows.</p></div>
+<div class="card"><div class="icon">⌁</div><h3>Learning paths</h3><p>Structure development journeys around learning goals and skills.</p></div>
+<div class="card"><div class="icon">✓</div><h3>Assessments</h3><p>Support assessment activities and provide visibility of learning outcomes.</p></div>
+<div class="card"><div class="icon">▧</div><h3>Certificates &amp; records</h3><p>Keep training records and certificate information together.</p></div>
+<div class="card"><div class="icon">▥</div><h3>Reports &amp; analytics</h3><p>Present learning activity, training status and progress for review.</p></div>
+</div></div></section>
+<section class="audience" id="about"><div class="container split">
+<div><div class="eyebrow">Designed for people and progress</div><h2>Make learning easier to manage — and easier to see.</h2><p>Learning is more than completing a course. Organisations need to coordinate people, learning activities and development records. Training providers need to support learners and manage delivery. TES Learning is being developed around these practical needs.</p>
+<div class="checklist"><div class="check"><b>✓</b><span>Separate learner, manager and administrator experiences.</span></div><div class="check"><b>✓</b><span>Support course, assignment and mandatory programme workflows.</span></div><div class="check"><b>✓</b><span>Bring skills, feedback, assessments and certificates into the learning picture.</span></div><div class="check"><b>✓</b><span>Use reporting views to help monitor learning activity.</span></div></div></div>
+<div class="feature-list"><div class="feature"><b>Learner workspace</b><span>My learning, course catalogue, learning paths and training records.</span></div><div class="feature"><b>Manager workspace</b><span>Team learning visibility and development oversight.</span></div><div class="feature"><b>Administrator workspace</b><span>Course, learner, content and programme administration.</span></div><div class="feature"><b>Skills development</b><span>Skills profiles and proficiency-level concepts.</span></div><div class="feature"><b>Learning governance</b><span>Role and permission design for different user responsibilities.</span></div><div class="feature"><b>Business-ready direction</b><span>A platform roadmap shaped around organisational learning needs.</span></div></div>
+</div></section>
+<div class="cta"><div class="container cta-inner"><div><h2>Ready to rethink your learning?</h2><p>See how TES Learning could support your organisation or training business.</p></div><a class="button" href="#demo">Talk to TES&nbsp; →</a></div></div>
+<section id="demo"><div class="container"><div class="section-head"><div class="eyebrow">Start a conversation</div><h2>Request a TES Learning Hub demonstration</h2><p>Tell us a little about your organisation and what you want your learning platform to help you achieve.</p></div>
+<div class="form-wrap"><form id="demoForm" class="form-grid">
+<div class="field"><label for="name">Full name</label><input id="name" name="name" required placeholder="Your name"></div>
+<div class="field"><label for="company">Organisation</label><input id="company" name="company" required placeholder="Company or training provider"></div>
+<div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" required placeholder="name@organisation.co.za"></div>
+<div class="field"><label for="type">I am interested as a</label><select id="type" name="type" required><option value="">Select one</option><option>Corporate organisation</option><option>Training provider</option><option>Other</option></select></div>
+<div class="field full"><label for="message">What would you like TES Learning to help with?</label><textarea id="message" name="message" placeholder="Tell us about your training and learning needs"></textarea></div>
+<div class="field full"><button class="button" type="submit">Submit demo request&nbsp; →</button><div class="form-note" id="formNote">This enquiry form is a front-end preview and must be connected to your business email or form service before going live.</div></div>
+</form></div></div></section>
+</main>
+<footer><div class="container foot"><div><b style="color:#fff">TES <span style="color:var(--teal)">LEARNING</span></b><br>A product of The Entity Solutions (Pty) Ltd</div><div><a href="login.html">Member sign in</a> &nbsp;·&nbsp; © <span id="year"></span> The Entity Solutions. All rights reserved.</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('demoForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formNote').textContent='Thank you. This is a front-end preview; connect the form to a receiving service before accepting live enquiries.';});
+</script>
+</body></html>
