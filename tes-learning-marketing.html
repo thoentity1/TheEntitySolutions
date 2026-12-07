@@ -78,6 +78,32 @@ footer{padding:32px 0;color:#91aab8;font-size:11px}.foot{display:flex;justify-co
 <footer><div class="container foot"><div><b style="color:#fff">TES <span style="color:var(--teal)">LEARNING</span></b><br>A product of The Entity Solutions (Pty) Ltd</div><div><a href="login.html">Member sign in</a> &nbsp;·&nbsp; © <span id="year"></span> The Entity Solutions. All rights reserved.</div></div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('demoForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formNote').textContent='Thank you. This is a front-end preview; connect the form to a receiving service before accepting live enquiries.';});
+document.getElementById('demoForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById('name').value;
+    const company = document.getElementById('company').value;
+    const email = document.getElementById('email').value;
+    const type = document.getElementById('type').value;
+    const message = document.getElementById('message').value;
+
+    const whatsappMessage =
+`TES LEARNING - NEW DEMO REQUEST
+
+Full Name: ${name}
+Organisation: ${company}
+Work Email: ${email}
+Interested As: ${type}
+
+Learning Requirements:
+${message}
+
+Please contact this prospective client to arrange a demonstration.`;
+
+    const whatsappURL = 'https://wa.me/27832142201?text=' +
+        encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, '_blank');
+});
 </script>
 </body></html>
