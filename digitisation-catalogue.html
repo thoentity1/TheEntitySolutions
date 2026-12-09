@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Digitisation & Digital Transformation | The Entity Solutions</title>
+<title>TES Digital Solutions Catalogue</title>
 
 <style>
 
@@ -25,7 +25,7 @@
 body {
     font-family: Arial, sans-serif;
     background: var(--navy);
-    color: var(--white);
+    color: white;
     line-height: 1.7;
 }
 
@@ -45,5 +45,601 @@ nav {
     margin-top: 15px;
 }
 
-na…
-[12:14, 09/12/2026] none: 
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: var(--turquoise);
+}
+
+.hero {
+    padding: 85px 10%;
+    text-align: center;
+    background: linear-gradient(135deg, #071525, #16344c);
+}
+
+.hero h1 {
+    color: var(--turquoise);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: auto;
+    color: var(--grey);
+    font-size: 18px;
+}
+
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: var(--turquoise);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro {
+    max-width: 850px;
+    margin: auto;
+    color: var(--grey);
+}
+
+.catalogue {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: var(--navy-light);
+    padding: 30px 25px;
+    border: 1px solid rgba(32,214,210,0.3);
+    border-radius: 12px;
+    transition: 0.3s;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--turquoise);
+    box-shadow: 0 5px 25px rgba(32,214,210,0.12);
+}
+
+.icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--turquoise);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--grey);
+    font-size: 15px;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 5px 12px;
+    border: 1px solid var(--turquoise);
+    border-radius: 20px;
+    color: var(--turquoise);
+    font-size: 12px;
+}
+
+.featured {
+    background: #0c2034;
+}
+
+.featured-box {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 35px;
+    border: 1px solid var(--turquoise);
+    border-radius: 12px;
+    background: var(--navy-light);
+}
+
+.featured-box h3 {
+    color: var(--turquoise);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.featured-box p {
+    color: var(--grey);
+}
+
+.models {
+    background: linear-gradient(135deg, #10243a, #071525);
+}
+
+.model-card {
+    background: var(--navy-light);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(32,214,210,0.3);
+}
+
+.model-card h3 {
+    color: var(--turquoise);
+    margin-bottom: 15px;
+}
+
+.model-card p {
+    color: var(--grey);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: var(--turquoise);
+    color: #071525;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: white;
+}
+
+.cta {
+    padding: 75px 10%;
+    text-align: center;
+    background: #10243a;
+}
+
+.cta h2 {
+    color: var(--turquoise);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: var(--grey);
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #06111e;
+    color: var(--grey);
+    font-size: 14px;
+}
+
+@media(max-width:600px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    nav a {
+        font-size: 14px;
+        margin: 6px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <h2>The Entity Solutions</h2>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="home.html#services">What We Do</a>
+        <a href="home.html#pricing">Pricing</a>
+        <a href="digitisation-catalogue.html">Catalogue</a>
+        <a href="dashboard.html">Digital Hub</a>
+        <a href="home.html#about">About</a>
+        <a href="home.html#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <h1>TES Digital Solutions Catalogue</h1>
+
+    <p>
+        Discover digital solutions designed to transform
+        business operations.
+
+        From custom applications and workflow automation
+        to integrated business platforms, we help
+        organisations embrace digital transformation.
+    </p>
+
+    <a href="home.html#contact" class="btn">
+        Discuss Your Requirements
+    </a>
+
+</section>
+
+
+<!-- CATALOGUE -->
+
+<section class="section">
+
+    <h2>Explore Our Digital Solutions</h2>
+
+    <p class="intro">
+        Explore our range of digitisation capabilities.
+        Each solution can be adapted to your organisation's
+        operational requirements.
+    </p>
+
+    <div class="catalogue">
+
+
+        <!-- 1 -->
+
+        <div class="card">
+
+            <div class="icon">📊</div>
+
+            <h3>Excel-to-Web Applications</h3>
+
+            <p>
+                Transform existing Excel spreadsheets
+                into interactive digital applications
+                with automated calculations, data capture
+                and reporting.
+            </p>
+
+            <span class="tag">Business Digitisation</span>
+
+        </div>
+
+
+        <!-- 2 -->
+
+        <div class="card">
+
+            <div class="icon">💻</div>
+
+            <h3>Custom Business Applications</h3>
+
+            <p>
+                Purpose-built applications designed
+                around your business processes,
+                operational requirements and
+                organisational objectives.
+            </p>
+
+            <span class="tag">Custom Development</span>
+
+        </div>
+
+
+        <!-- 3 -->
+
+        <div class="card">
+
+            <div class="icon">⚙️</div>
+
+            <h3>Business Process Automation</h3>
+
+            <p>
+                Streamline repetitive activities,
+                automate administrative workflows
+                and improve operational productivity.
+            </p>
+
+            <span class="tag">Automation</span>
+
+        </div>
+
+
+        <!-- 4 -->
+
+        <div class="card">
+
+            <div class="icon">👥</div>
+
+            <h3>Workforce Management</h3>
+
+            <p>
+                Digital workforce administration,
+                employee management, timesheets
+                and operational tracking solutions.
+            </p>
+
+            <span class="tag">Workforce Solutions</span>
+
+        </div>
+
+
+        <!-- 5 -->
+
+        <div class="card">
+
+            <div class="icon">🎓</div>
+
+            <h3>Learning Management Systems</h3>
+
+            <p>
+                Digital learning environments
+                supporting course management,
+                learner administration, training
+                delivery and organisational development.
+            </p>
+
+            <span class="tag">Digital Learning</span>
+
+        </div>
+
+
+        <!-- 6 -->
+
+        <div class="card">
+
+            <div class="icon">📈</div>
+
+            <h3>Reporting & Analytics</h3>
+
+            <p>
+                Transform business information into
+                meaningful dashboards, performance
+                indicators and management reports.
+            </p>
+
+            <span class="tag">Business Intelligence</span>
+
+        </div>
+
+
+        <!-- 7 -->
+
+        <div class="card">
+
+            <div class="icon">📱</div>
+
+            <h3>Offline-Capable Applications</h3>
+
+            <p>
+                Digital applications supporting
+                offline data capture and subsequent
+                synchronisation when connectivity
+                becomes available.
+            </p>
+
+            <span class="tag">Mobile Solutions</span>
+
+        </div>
+
+
+        <!-- 8 -->
+
+        <div class="card">
+
+            <div class="icon">🏢</div>
+
+            <h3>Project Management Systems</h3>
+
+            <p>
+                Digital project tracking, task
+                management, progress monitoring,
+                resource coordination and reporting.
+            </p>
+
+            <span class="tag">Project Solutions</span>
+
+        </div>
+
+
+        <!-- 9 -->
+
+        <div class="card">
+
+            <div class="icon">☁️</div>
+
+            <h3>Cloud-Based Applications</h3>
+
+            <p>
+                Centralised business applications
+                providing controlled access to
+                information and digital services.
+            </p>
+
+            <span class="tag">Cloud Solutions</span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- FEATURED SOLUTIONS -->
+
+<section class="section featured">
+
+    <h2>Featured TES Solutions</h2>
+
+    <p class="intro">
+        Discover our digital platforms and
+        application development capabilities.
+    </p>
+
+
+    <div class="featured-box">
+
+        <h3>TES Project Transformer</h3>
+
+        <p>
+            A digital project transformation solution
+            designed to modernise traditional project
+            management and progress tracking.
+
+            Supporting digital data capture,
+            automated calculations, project monitoring
+            and reporting.
+        </p>
+
+    </div>
+
+
+    <div class="featured-box">
+
+        <h3>TES Digital Hub</h3>
+
+        <p>
+            A central digital platform providing
+            access to modular business applications.
+
+            Designed to support organisations through
+            integrated applications, user management
+            and controlled application access.
+        </p>
+
+    </div>
+
+
+    <div class="featured-box">
+
+        <h3>TES Learning</h3>
+
+        <p>
+            A digital learning management environment
+            designed to support organisations,
+            training providers and learners through
+            structured digital learning experiences.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- COMMERCIAL MODELS -->
+
+<section class="section models">
+
+    <h2>How We Deliver Our Solutions</h2>
+
+    <p class="intro">
+        Flexible engagement models designed
+        around your business requirements.
+    </p>
+
+    <div class="catalogue">
+
+
+        <div class="model-card">
+
+            <h3>Once-Off Development</h3>
+
+            <p>
+                Custom application development
+                based on an agreed project scope,
+                requirements and deliverables.
+            </p>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <h3>Subscription Solutions</h3>
+
+            <p>
+                Access selected TES digital
+                applications through monthly
+                or annual subscription arrangements.
+            </p>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <h3>Enterprise Solutions</h3>
+
+            <p>
+                Bespoke digital solutions,
+                integration, hosting, maintenance
+                and ongoing technical support.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <h2>Let's Digitise Your Business</h2>
+
+    <p>
+        Have an idea, spreadsheet or business process
+        that could benefit from digitisation?
+
+        Let's discuss how The Entity Solutions
+        can help transform your operations.
+    </p>
+
+    <a href="home.html#contact" class="btn">
+        Request a Consultation
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 The Entity Solutions (Pty) Ltd.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Business Innovation |
+        Digital Transformation |
+        Intelligent Solutions
+    </p>
+
+</footer>
+
+</body>
+</html>
