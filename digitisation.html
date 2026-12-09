@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Digitisation & Digital Transformation | The Entity Solutions</title>
+
+<style>
+
+:root {
+    --navy: #071525;
+    --navy-light: #10243a;
+    --turquoise: #20d6d2;
+    --white: #ffffff;
+    --grey: #b8c5d3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--navy);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+header {
+    background: #091827;
+    padding: 25px 8%;
+    text-align: center;
+    border-bottom: 1px solid rgba(32,214,210,0.2);
+}
+
+header h2 {
+    color: var(--turquoise);
+    font-size: 27px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: var(--turquoise);
+}
+
+.hero {
+    padding: 90px 10%;
+    text-align: center;
+    background: linear-gradient(135deg, #071525, #132e47);
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: var(--turquoise);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: auto;
+    color: var(--grey);
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: var(--turquoise);
+    color: #071525;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: white;
+}
+
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: var(--turquoise);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.section-intro {
+    max-width: 850px;
+    margin: auto auto 40px;
+    color: var(--grey);
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: var(--navy-light);
+    padding: 30px 25px;
+    border: 1px solid rgba(32,214,210,0.2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--turquoise);
+}
+
+.card .icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--turquoise);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--grey);
+    font-size: 15px;
+}
+
+.process {
+    background: #0c2034;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.process-item {
+    padding: 25px;
+    border-radius: 10px;
+    background: var(--navy-light);
+}
+
+.process-item h3 {
+    color: var(--turquoise);
+    margin-bottom: 10px;
+}
+
+.showcase {
+    background: linear-gradient(135deg, #10243a, #071525);
+}
+
+.showcase-box {
+    max-width: 850px;
+    margin: 35px auto 0;
+    padding: 35px;
+    background: var(--navy-light);
+    border-radius: 12px;
+    border: 1px solid var(--turquoise);
+}
+
+.showcase-box h3 {
+    color: var(--turquoise);
+    margin-bottom: 15px;
+}
+
+.showcase-box p {
+    color: var(--grey);
+}
+
+.cta {
+    padding: 75px 10%;
+    text-align: center;
+    background: #10243a;
+}
+
+.cta h2 {
+    color: var(--turquoise);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: var(--grey);
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #06111e;
+    color: var(--grey);
+    font-size: 14px;
+}
+
+@media(max-width: 600px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <h2>The Entity Solutions</h2>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="home.html#services">What We Do</a>
+        <a href="home.html#pricing">Pricing</a>
+        <a href="home.html#catalogue">Catalogue</a>
+        <a href="dashboard.html">Digital Hub</a>
+        <a href="home.html#about">About</a>
+        <a href="home.html#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <h1>Digitisation & Digital Transformation</h1>
+
+    <p>
+        Transform the way your business operates.
+
+        We convert manual processes, spreadsheets and
+        paper-based operations into intelligent digital
+        applications designed to improve efficiency,
+        accuracy and business performance.
+    </p>
+
+    <a href="home.html#contact" class="btn">
+        Transform Your Business
+    </a>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="section">
+
+    <h2>Modernise Your Business Operations</h2>
+
+    <p class="section-intro">
+
+        Every business has processes that consume time,
+        resources and administrative effort.
+
+        The Entity Solutions helps organisations move
+        from traditional manual operations to modern
+        digital environments through customised
+        technology solutions.
+
+    </p>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="section">
+
+    <h2>Our Digitisation Services</h2>
+
+    <p class="section-intro">
+        Practical digital solutions designed around
+        your business requirements.
+    </p>
+
+    <div class="services">
+
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Excel-to-Application Conversion</h3>
+            <p>
+                Convert complex Excel spreadsheets into
+                interactive web and desktop applications
+                with automated calculations and reporting.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Custom Application Development</h3>
+            <p>
+                Develop customised business applications
+                designed around your operational needs,
+                workflows and business objectives.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Business Process Automation</h3>
+            <p>
+                Automate repetitive administrative tasks
+                and streamline business processes to
+                improve productivity.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔄</div>
+            <h3>Digital Workflow Management</h3>
+            <p>
+                Replace manual processes with structured
+                digital workflows, approvals, tracking
+                and operational management.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📈</div>
+            <h3>Digital Reporting & Dashboards</h3>
+            <p>
+                Transform operational data into meaningful
+                reports, management dashboards and
+                real-time business insights.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📱</div>
+            <h3>Offline-Capable Applications</h3>
+            <p>
+                Develop applications that support
+                offline data capture and synchronisation
+                when connectivity becomes available.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏢</div>
+            <h3>Legacy System Digitisation</h3>
+            <p>
+                Modernise existing business processes
+                and replace outdated operational systems
+                with more efficient digital solutions.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">☁️</div>
+            <h3>Cloud-Based Business Solutions</h3>
+            <p>
+                Access business applications and
+                operational information through
+                secure, cloud-based platforms.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- OUR APPROACH -->
+
+<section class="section process">
+
+    <h2>Our Digitisation Approach</h2>
+
+    <p class="section-intro">
+        We follow a structured approach to ensure
+        that every solution addresses real business needs.
+    </p>
+
+    <div class="process-grid">
+
+        <div class="process-item">
+            <h3>01. Discover</h3>
+            <p>
+                Understand your existing processes,
+                challenges and business requirements.
+            </p>
+        </div>
+
+        <div class="process-item">
+            <h3>02. Design</h3>
+            <p>
+                Develop a digital solution architecture
+                aligned with your business objectives.
+            </p>
+        </div>
+
+        <div class="process-item">
+            <h3>03. Develop</h3>
+            <p>
+                Build and configure your customised
+                digital application.
+            </p>
+        </div>
+
+        <div class="process-item">
+            <h3>04. Implement</h3>
+            <p>
+                Test, deploy and introduce the solution
+                into your business environment.
+            </p>
+        </div>
+
+        <div class="process-item">
+            <h3>05. Support</h3>
+            <p>
+                Provide ongoing maintenance,
+                enhancements and technical support.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SOLUTION SHOWCASE -->
+
+<section class="section showcase">
+
+    <h2>Digital Solutions That Deliver</h2>
+
+    <p class="section-intro">
+        We don't just digitise documents.
+        We transform the way businesses work.
+    </p>
+
+    <div class="showcase-box">
+
+        <h3>TES Earthworks Pro</h3>
+
+        <p>
+            An example of our digitisation capabilities
+            is the transformation of traditional
+            earthworks progress tracking into a
+            dedicated digital application.
+
+            The solution supports digital progress
+            tracking, engineering measurements,
+            automated calculations, reporting and
+            offline-capable operations.
+        </p>
+
+    </div>
+
+    <div class="showcase-box">
+
+        <h3>TES Digital Hub</h3>
+
+        <p>
+            Our modular digital platform brings
+            business applications and services
+            together in one central environment.
+
+            Designed to support organisations with
+            accessible, integrated and scalable
+            digital solutions.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+
+    <h2>Ready to Digitise Your Business?</h2>
+
+    <p>
+        Let's identify opportunities to improve your
+        business operations through technology.
+    </p>
+
+    <a href="home.html#contact" class="btn">
+        Contact The Entity Solutions
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 The Entity Solutions (Pty) Ltd.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Business Innovation | Digital Transformation |
+        Intelligent Solutions
+    </p>
+
+</footer>
+
+</body>
+</html>
