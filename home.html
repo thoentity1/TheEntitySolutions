@@ -1160,7 +1160,13 @@ document.addEventListener("DOMContentLoaded", function() {
     if (orderDetails && savedOrder) {
         orderDetails.value = savedOrder;
     }
+const selectedPlan = new URLSearchParams(window.location.search).get("plan");
 
+if (selectedPlan && orderDetails) {
+    orderDetails.value = "Selected Package: " +
+        selectedPlan.replace(/-/g, " ");
+}
+    
 });
 
 function sendWhatsApp() {
