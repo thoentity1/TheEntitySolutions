@@ -1149,5 +1149,21 @@
     All Rights Reserved.
 
 </footer>
-```
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const orderDetails = document.getElementById("orderDetails");
+    const savedOrder = localStorage.getItem("orderMessage");
+
+    if (orderDetails && savedOrder) {
+        orderDetails.value = savedOrder;
+    }
+
+});
+</script>
+
+</body>
+</html>
+
 
