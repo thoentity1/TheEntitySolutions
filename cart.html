@@ -183,6 +183,7 @@ document.addEventListener("keydown", function(e){
 <div class="cart-container" id="cartContainer"></div>
 
 <script>
+
 function loadCart(){
     let cart = JSON.parse(localStorage.getItem("cart")) || [];
     let container = document.getElementById("cartContainer");
@@ -196,22 +197,24 @@ function loadCart(){
     let total = 0;
 
     cart.forEach((item, index) => {
-        total += item.price;
+        let price = Number(item.price) || 0;
+        total += price;
 
         container.innerHTML += `
             <div class="cart-item">
                 <div>
                     <div class="item-name">${item.name}</div>
-                    <div class="item-price">R${item.price.toLocaleString()}</div>
+                    <div class="item-price">R${price.toLocaleString()}</div>
                 </div>
-                <button class="remove-btn" onclick="removeItem(${index})">Remove</button>
+                <button class="remove-btn" onclick="removeItem(${index})">
+                    Remove
+                </button>
             </div>
         `;
     });
 
     container.innerHTML += `
         <div class="total">Total: R${total.toLocaleString()}</div>
-
         <div class="cart-actions">
             <button class="btn clear-btn" onclick="clearCart()">Clear Cart</button>
             <button class="btn checkout-btn" onclick="goToContact()">Proceed to Checkout</button>
@@ -221,7 +224,7 @@ function loadCart(){
 
 function removeItem(index){
     let cart = JSON.parse(localStorage.getItem("cart")) || [];
-    cart.splice(index,1);
+    cart.splice(index, 1);
     localStorage.setItem("cart", JSON.stringify(cart));
     loadCart();
     updateCartCount();
@@ -229,12 +232,44 @@ function removeItem(index){
 
 function clearCart(){
     localStorage.removeItem("cart");
+    localStorage.removeItem("orderMessage");
     loadCart();
     updateCartCount();
 }
 
+function updateCartCount(){
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    document.getElementById("cart-count").textContent = cart.length;
+}
+
 function goToContact(){
-  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    if(cart.length === 0){
+        alert("Your cart is empty");
+        return;
+    }
+
+    let total = 0;
+    let orderText = "ORDER DETAILS\n\n";
+
+    cart.forEach(item => {
+        let price = Number(item.price) || 0;
+        orderText += item.name + " - R" + price.toLocaleString() + "\n";
+        total += price;
+    });
+
+    orderText += "\nTOTAL: R" + total.toLocaleString();
+
+    localStorage.setItem("orderMessage", orderText);
+
+    window.location.href = "home.html#contact";
+}
+
+loadCart();
+updateCartCount();
+
 
   if(cart.length === 0){
     alert("Your cart is empty");
