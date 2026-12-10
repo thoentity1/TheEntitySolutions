@@ -1150,6 +1150,7 @@
 
 </footer>
 
+
 <script>
 document.addEventListener("DOMContentLoaded", function() {
 
@@ -1161,9 +1162,40 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
 });
-</script>
 
+function sendWhatsApp() {
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("customerMessage").value.trim();
+    const order = document.getElementById("orderDetails").value.trim();
+    const delivery = document.getElementById("delivery").value.trim();
+
+    if (!name || !phone || !email) {
+        alert("Please complete your Name, Phone and Email.");
+        return;
+    }
+
+    const whatsappMessage =
+        "THE ENTITY SOLUTIONS - ENQUIRY / ORDER\n\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Email: " + email + "\n\n" +
+        "Message:\n" + message + "\n\n" +
+        "Order Details:\n" + order + "\n\n" +
+        "Delivery Address:\n" + delivery;
+
+    const whatsappURL =
+        "https://wa.me/27832142201?text=" +
+        encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank");
+
+}
+</script>
 </body>
 </html>
+
 
 
